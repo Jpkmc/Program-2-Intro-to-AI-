@@ -1,0 +1,182 @@
+
+[2026-04-21 18:01:21] Generation 1
+------------------------------------------------------------
+Room Conflicts: 0
+Room Size Violations: 8
+  - Too Small: 2
+  - Too Large: 6
+Facilitator Violations:
+  - Overload: 0
+  - Underload: 3
+SLA 101 Same Time: 0
+SLA 191 Same Time: 0
+Total Violations: 8
+
+[2026-04-21 18:01:22] Generation 2
+------------------------------------------------------------
+Room Conflicts: 0
+Room Size Violations: 7
+  - Too Small: 4
+  - Too Large: 3
+Facilitator Violations:
+  - Overload: 0
+  - Underload: 4
+SLA 101 Same Time: 0
+SLA 191 Same Time: 0
+Total Violations: 7
+
+[2026-04-21 18:01:22] Generation 3
+------------------------------------------------------------
+Room Conflicts: 1
+Room Size Violations: 6
+  - Too Small: 0
+  - Too Large: 6
+Facilitator Violations:
+  - Overload: 0
+  - Underload: 4
+SLA 101 Same Time: 0
+SLA 191 Same Time: 0
+Total Violations: 7
+
+[2026-04-21 18:01:22] Generation 4
+------------------------------------------------------------
+Room Conflicts: 0
+Room Size Violations: 4
+  - Too Small: 2
+  - Too Large: 2
+Facilitator Violations:
+  - Overload: 0
+  - Underload: 4
+SLA 101 Same Time: 0
+SLA 191 Same Time: 0
+Total Violations: 4
+
+[2026-04-21 18:01:22] Generation 10
+------------------------------------------------------------
+Room Conflicts: 0
+Room Size Violations: 1
+  - Too Small: 0
+  - Too Large: 1
+Facilitator Violations:
+  - Overload: 0
+  - Underload: 1
+SLA 101 Same Time: 0
+SLA 191 Same Time: 0
+Total Violations: 1
+
+[2026-04-21 18:01:22] Generation 20
+------------------------------------------------------------
+Room Conflicts: 0
+Room Size Violations: 0
+  - Too Small: 0
+  - Too Large: 0
+Facilitator Violations:
+  - Overload: 0
+  - Underload: 0
+SLA 101 Same Time: 0
+SLA 191 Same Time: 0
+Total Violations: 0
+
+[2026-04-21 18:01:23] Generation 30
+------------------------------------------------------------
+Room Conflicts: 0
+Room Size Violations: 0
+  - Too Small: 0
+  - Too Large: 0
+Facilitator Violations:
+  - Overload: 0
+  - Underload: 0
+SLA 101 Same Time: 0
+SLA 191 Same Time: 0
+Total Violations: 0
+
+[2026-04-21 18:01:23] Generation 40
+------------------------------------------------------------
+Room Conflicts: 0
+Room Size Violations: 0
+  - Too Small: 0
+  - Too Large: 0
+Facilitator Violations:
+  - Overload: 0
+  - Underload: 0
+SLA 101 Same Time: 0
+SLA 191 Same Time: 0
+Total Violations: 0
+
+[2026-04-21 18:01:23] Generation 50
+------------------------------------------------------------
+Room Conflicts: 0
+Room Size Violations: 0
+  - Too Small: 0
+  - Too Large: 0
+Facilitator Violations:
+  - Overload: 0
+  - Underload: 0
+SLA 101 Same Time: 0
+SLA 191 Same Time: 0
+Total Violations: 0
+
+[2026-04-21 18:01:24] Generation 60
+------------------------------------------------------------
+Room Conflicts: 0
+Room Size Violations: 0
+  - Too Small: 0
+  - Too Large: 0
+Facilitator Violations:
+  - Overload: 0
+  - Underload: 0
+SLA 101 Same Time: 0
+SLA 191 Same Time: 0
+Total Violations: 0
+
+[2026-04-21 18:01:24] Generation 70
+------------------------------------------------------------
+Room Conflicts: 0
+Room Size Violations: 0
+  - Too Small: 0
+  - Too Large: 0
+Facilitator Violations:
+  - Overload: 0
+  - Underload: 0
+SLA 101 Same Time: 0
+SLA 191 Same Time: 0
+Total Violations: 0
+
+[2026-04-21 18:01:25] Generation 80
+------------------------------------------------------------
+Room Conflicts: 0
+Room Size Violations: 0
+  - Too Small: 0
+  - Too Large: 0
+Facilitator Violations:
+  - Overload: 0
+  - Underload: 0
+SLA 101 Same Time: 0
+SLA 191 Same Time: 0
+Total Violations: 0
+
+[2026-04-21 18:01:25] Generation 90
+------------------------------------------------------------
+Room Conflicts: 0
+Room Size Violations: 0
+  - Too Small: 0
+  - Too Large: 0
+Facilitator Violations:
+  - Overload: 0
+  - Underload: 0
+SLA 101 Same Time: 0
+SLA 191 Same Time: 0
+Total Violations: 0
+
+[2026-04-21 18:01:25] Generation 100
+------------------------------------------------------------
+Room Conflicts: 0
+Room Size Violations: 0
+  - Too Small: 0
+  - Too Large: 0
+Facilitator Violations:
+  - Overload: 0
+  - Underload: 0
+SLA 101 Same Time: 0
+SLA 191 Same Time: 0
+Total Violations: 0
